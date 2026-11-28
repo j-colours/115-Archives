@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Deploy') {
             steps {
-                sh './k8s/deploy.sh'
+                sh './jenkins/deploy.sh'
             }
         }
     }
