@@ -2,10 +2,18 @@ pipeline {
     agent any
 
     stages {
+        // stage('Pre-Deploy Test') {
+        //     // ...
+        // }
+
         stage('Deploy') {
             steps {
                 sh './jenkins/deploy.sh'
             }
         }
+
+        // stage('Post-Deploy Test') {
+        //     // ...
+        // }
     }
 }
